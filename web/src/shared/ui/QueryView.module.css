@@ -1,0 +1,7 @@
+.data {
+  transition: opacity 120ms;
+}
+
+.data[aria-busy='true'] {
+  opacity: 0.5;
+}

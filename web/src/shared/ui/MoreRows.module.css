@@ -1,0 +1,17 @@
+.more {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 16px 0;
+}
+
+.error {
+  flex-basis: 100%;
+  color: var(--loss);
+}
+
+.count {
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}

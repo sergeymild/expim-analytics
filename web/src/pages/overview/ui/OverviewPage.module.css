@@ -1,0 +1,21 @@
+.report {
+  display: grid;
+  gap: 32px;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.columns {
+  display: grid;
+  gap: 32px 40px;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+}
+
+.chart {
+  min-height: 232px;
+}
+
+@media (max-width: 1000px) {
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

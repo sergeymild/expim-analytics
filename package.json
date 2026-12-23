@@ -1,0 +1,31 @@
+{
+  "name": "expim-analytics",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.13.0 || >=24.11.0"
+  },
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n server,web \"npm run dev -w server\" \"npm run dev -w web\"",
+    "build": "npm run build -w web",
+    "start": "npm run build && npm run start -w server",
+    "db:reset": "npm run db:reset -w server",
+    "test": "npm run test -w server && npm run test -w web",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w web",
+    "lint:fsd": "npm run lint:fsd -w web",
+    "check": "npm run typecheck && npm run lint:fsd && npm test && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "prettier": "^3.10.3"
+  },
+  "overrides": {
+    "@steiger/toolkit": {
+      "vitest": "^5.1.2"
+    }
+  }
+}

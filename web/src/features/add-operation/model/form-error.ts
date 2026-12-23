@@ -1,0 +1,13 @@
+export type FormError =
+  | 'date'
+  | 'pastDate'
+  | 'futureDate'
+  | 'product'
+  | 'productName'
+  | 'marketplace'
+  | 'quantity'
+  | 'money'
+  | 'maxQuantity'
+  | 'maxPrice'
+  | 'maxExpense'
+  | 'maxName'

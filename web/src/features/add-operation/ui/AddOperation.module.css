@@ -1,0 +1,35 @@
+.buttons {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.status {
+  flex-basis: 100%;
+}
+
+.status:empty {
+  position: absolute;
+}
+
+.notice {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 14px;
+  border-left: 3px solid var(--accent);
+  background: var(--tint);
+}
+
+@media (max-width: 640px) {
+  .buttons {
+    width: 100%;
+    margin-left: 0;
+  }
+
+  .buttons button {
+    flex: 1 1 auto;
+    padding: 6px 8px;
+  }
+}

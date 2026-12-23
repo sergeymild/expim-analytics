@@ -1,0 +1,33 @@
+.tooltip {
+  min-width: 190px;
+  padding: 10px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  background: var(--paper);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.profit {
+  margin-bottom: 4px;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.tooltip dl {
+  margin: 0;
+}
+
+.tooltip dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.tooltip dt {
+  color: var(--ink-soft);
+}
+
+.tooltip dd {
+  margin: 0;
+}

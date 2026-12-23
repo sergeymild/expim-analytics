@@ -1,0 +1,26 @@
+.value {
+  font-size: min(36px, 9cqi);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.value[data-loss='true'] {
+  color: var(--loss);
+}
+
+.formula {
+  margin: 4px 0 20px;
+  color: var(--ink-soft);
+}
+
+.date {
+  display: block;
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.batches {
+  padding: 0 0 8px 12px;
+  background: var(--tint);
+}

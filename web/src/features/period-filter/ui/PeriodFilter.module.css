@@ -1,0 +1,85 @@
+.filter {
+  display: flex;
+  min-width: 0;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.preset {
+  min-height: 36px;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--ink-soft);
+  font: inherit;
+  cursor: pointer;
+}
+
+.preset:hover {
+  background: var(--tint);
+  color: var(--ink);
+}
+
+.preset[aria-pressed='true'] {
+  background: var(--tint-strong);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.range {
+  color: var(--ink-soft);
+}
+
+.dates {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.dates label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--ink-soft);
+}
+
+.dates input {
+  height: 36px;
+  padding: 0 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+
+.dates input[aria-invalid='true'] {
+  border-color: var(--loss);
+}
+
+.error {
+  color: var(--loss);
+}
+
+@media (max-width: 640px) {
+  .presets {
+    margin: 0 -8px;
+  }
+
+  .preset {
+    padding: 6px 8px;
+  }
+
+  .dates input {
+    width: 130px;
+  }
+}

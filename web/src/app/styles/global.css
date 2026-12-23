@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light;
+  --paper: #fff;
+  --tint: #f1f5f6;
+  --tint-strong: #e1e9eb;
+  --line: #dbe3e6;
+  --line-strong: #a9b8be;
+  --ink: #14252c;
+  --ink-mid: #43565e;
+  --ink-soft: #52646b;
+  --neutral: #97a6ac;
+  --accent: #006f96;
+  --accent-dark: #00587a;
+  --cost: #d0702e;
+  --loss: #b3261e;
+  --loss-tint: #fbefee;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family:
+    -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans', Arial,
+    sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+  text-size-adjust: 100%;
+}
+
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  margin: 0;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

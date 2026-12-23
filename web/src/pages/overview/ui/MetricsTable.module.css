@@ -1,0 +1,81 @@
+.nameColumn {
+  width: 20%;
+}
+
+.fixed th {
+  overflow-wrap: break-word;
+}
+
+.profit {
+  font-weight: 600;
+}
+
+.detail {
+  display: none;
+  color: var(--ink-soft);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.fixed .meter {
+  width: 14%;
+  padding-left: 28px;
+}
+
+.fixed .part th {
+  padding-left: 24px;
+}
+
+.fixed .part th,
+.fixed .part td:not([data-loss='true']) {
+  color: var(--ink-soft);
+}
+
+.fixed .part .profit {
+  font-weight: 400;
+}
+
+@media (max-width: 1200px) {
+  .fixed .meter {
+    display: none;
+  }
+
+  .fixed table th,
+  .fixed table td {
+    padding-right: 6px;
+    padding-left: 6px;
+    font-size: 14px;
+  }
+
+  .fixed table .part th {
+    padding-left: 18px;
+  }
+}
+
+@media (max-width: 960px) {
+  .nameColumn {
+    width: 32%;
+  }
+
+  .fixed table .part th {
+    padding-left: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .fixed table th,
+  .fixed table td {
+    padding-right: 4px;
+    padding-left: 4px;
+    font-size: 13px;
+  }
+
+  .fixed table .revenue {
+    display: none;
+  }
+
+  .detail {
+    display: block;
+    white-space: nowrap;
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "tsx src/server.ts",
+    "db:reset": "tsx scripts/reset-database.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "migration:generate": "NODE_OPTIONS='--import tsx' typeorm migration:generate -d src/db/cli-data-source.ts",
+    "migration:run": "NODE_OPTIONS='--import tsx' typeorm migration:run -d src/db/cli-data-source.ts",
+    "migration:revert": "NODE_OPTIONS='--import tsx' typeorm migration:revert -d src/db/cli-data-source.ts"
+  },
+  "dependencies": {
+    "@fastify/ajv-compiler": "^4.0.9",
+    "@fastify/autoload": "^6.6.0",
+    "@fastify/env": "^7.0.1",
+    "@fastify/static": "^11.0.0",
+    "@fastify/swagger": "^9.10.0",
+    "@fastify/swagger-ui": "^6.1.5",
+    "@fastify/type-provider-typebox": "^6.3.1",
+    "better-sqlite3": "^13.2.0",
+    "fastify": "^5.12.10",
+    "fastify-plugin": "^6.0.1",
+    "tsx": "^4.23.16",
+    "typebox": "^1.4.12",
+    "typeorm": "^1.1.4"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

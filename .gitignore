@@ -1,0 +1,11 @@
+node_modules
+dist
+.build
+*.db
+*.db-*
+.env
+.DS_Store
+reports
+.stryker-tmp
+.idea
+.vscode

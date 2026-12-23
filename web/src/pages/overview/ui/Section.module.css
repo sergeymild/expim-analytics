@@ -1,0 +1,22 @@
+.section {
+  min-width: 0;
+  padding-top: 12px;
+  border-top: 2px solid var(--ink);
+}
+
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 16px;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 17px;
+}
+
+.note {
+  color: var(--ink-soft);
+}

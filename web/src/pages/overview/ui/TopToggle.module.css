@@ -1,0 +1,11 @@
+.toggle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 12px 0;
+}
+
+.losing {
+  color: var(--loss);
+}

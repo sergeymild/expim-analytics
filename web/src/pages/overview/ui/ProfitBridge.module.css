@@ -1,0 +1,110 @@
+.steps {
+  container-type: inline-size;
+  display: grid;
+  gap: 0 14px;
+  grid-template-columns: auto minmax(0, 1fr) auto auto;
+  font-variant-numeric: tabular-nums;
+}
+
+.step {
+  display: grid;
+  align-items: center;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  padding: 7px 8px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.step:hover {
+  background: var(--tint);
+}
+
+.step[data-metric='revenue'],
+.step[data-metric='profit'] {
+  font-weight: 600;
+}
+
+.step[data-metric='profit'] {
+  border-top: 1px solid var(--ink);
+}
+
+.track {
+  position: relative;
+  height: 20px;
+}
+
+.bar {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  min-width: 2px;
+  border-radius: 0 4px 4px 0;
+  background: var(--cost);
+}
+
+.step[data-metric='revenue'] .bar {
+  background: var(--ink-mid);
+}
+
+.step[data-metric='cogs'] .bar {
+  background: var(--neutral);
+}
+
+.step[data-metric='profit'] .bar {
+  background: var(--accent);
+}
+
+.step[data-metric='cogs'] .bar,
+.step[data-metric='commission'] .bar,
+.step[data-metric='logistics'] .bar,
+.step[data-metric='ads'] .bar {
+  border-radius: 2px;
+}
+
+.step[data-loss='true'] .bar {
+  border-radius: 4px 0 0 4px;
+  background: var(--loss);
+}
+
+.step[data-loss='true'] .amount {
+  color: var(--loss);
+}
+
+.amount,
+.share {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.share {
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+
+@media (max-width: 640px) {
+  .steps {
+    gap: 0 8px;
+  }
+
+  .step {
+    padding: 7px 0;
+  }
+}
+
+@container (max-width: 480px) {
+  .step {
+    gap: 4px 8px;
+    grid-template-columns: minmax(0, 1fr) auto 7ch;
+  }
+
+  .track {
+    height: 8px;
+    grid-column: 1 / -1;
+    order: 1;
+  }
+}

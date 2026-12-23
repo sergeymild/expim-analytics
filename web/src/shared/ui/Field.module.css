@@ -1,0 +1,57 @@
+.field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-weight: 500;
+}
+
+.control {
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  padding: 0 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 4px;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-size: 16px;
+}
+
+.input[aria-invalid='true'] {
+  border-color: var(--loss);
+}
+
+.control:has(.suffix) .input {
+  padding-right: 48px;
+}
+
+.suffix {
+  position: absolute;
+  top: 0;
+  right: 10px;
+  color: var(--ink-soft);
+  line-height: 40px;
+  pointer-events: none;
+}
+
+.hint,
+.error {
+  font-size: 13px;
+}
+
+.hint {
+  color: var(--ink-soft);
+}
+
+.error {
+  color: var(--loss);
+}

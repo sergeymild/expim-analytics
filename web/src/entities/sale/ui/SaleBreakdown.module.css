@@ -1,0 +1,56 @@
+.breakdown {
+  display: grid;
+  gap: 16px 40px;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  padding: 14px 16px 16px;
+  background: var(--tint);
+  font-variant-numeric: tabular-nums;
+}
+
+.title {
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.lines {
+  margin: 0;
+}
+
+.lines > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 3px 0;
+}
+
+.lines dd {
+  margin: 0;
+  white-space: nowrap;
+}
+
+.lines dd[data-loss='true'] {
+  color: var(--loss);
+}
+
+.batch {
+  white-space: nowrap;
+}
+
+.math {
+  margin-left: 4px;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.lines > .total {
+  margin-top: 4px;
+  padding-top: 6px;
+  border-top: 1px solid var(--line-strong);
+  font-weight: 600;
+}
+
+.total .math {
+  font-weight: 400;
+}

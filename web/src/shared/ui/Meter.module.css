@@ -1,0 +1,23 @@
+.track {
+  display: block;
+  width: 100%;
+  height: 8px;
+}
+
+.fill {
+  display: block;
+  height: 100%;
+  border-radius: 0 4px 4px 0;
+}
+
+.accent {
+  background: var(--accent);
+}
+
+.cost {
+  background: var(--cost);
+}
+
+.loss {
+  background: var(--loss);
+}
